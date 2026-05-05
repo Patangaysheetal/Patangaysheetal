@@ -1,6 +1,6 @@
 # 👋 Hello, I’m Sheetal Patangay  
 
-### 💡 *Data Scientist | Associate Project Manager | Women in Tech Advocate | PMP Aspirant | CAPM Candidate*  
+### 💡 *Data Scientist | Associate Project Manager | Women in Tech Advocate | PMP Aspirant | CAPM-PMI Certified*  
 
 I’m a **data scientist turned strategy specialist**, endlessly curious about how data, creativity, and human insight can shape better decisions and smarter products.  
 
